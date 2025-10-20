@@ -1,0 +1,221 @@
+#underlined-text-rect {
+  text-decoration: solid;
+
+  text-decoration-line: underline;
+
+  text-decoration-thickness: 1.2px;
+}
+
+#underlined-text {
+  text-decoration: wavy;
+
+  text-decoration-line: underline;
+
+  text-decoration-thickness: 1.2px;
+
+  font-family: "Courier New", Courier, monospace;
+}
+
+#text-set-1 {
+  display: flex;
+
+  position: relative;
+
+  width: 40%;
+}
+
+#description-reina {
+  width: 90%;
+
+  margin: 0 auto;
+
+  font-family: "Courier New", Courier, monospace;
+}
+
+#info-about-reina-text {
+  font-family: "Courier New", Courier, monospace;
+}
+
+#about-author-div {
+  position: relative;
+
+  bottom: 350px;
+
+  width: 100vw;
+
+  text-align: center;
+
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  color: rgb(48, 48, 128);
+}
+
+#about-author-sub-div {
+  width: 85%;
+
+  margin: 0 auto;
+}
+
+#reina-maria-title {
+  text-align: center;
+
+  position: relative;
+
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  color: white;
+
+  font-size: 5.5vw;
+
+  height: 400px;
+
+  width: 30px;
+
+  padding-top: 80px;
+
+  left: 30%;
+
+  z-index: -5;
+}
+
+#reina-repertoire-div {
+  margin: 0 auto;
+  
+  position: relative;
+
+  bottom: 140px;
+
+}
+
+#credits {
+  position: relative;
+
+  text-align: center;
+
+  top: 60px;
+
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  color: rgb(48, 48, 128);
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  #about-author-div {
+    position: relative;
+
+    width: 30%;
+
+    bottom: 350px;
+
+    text-align: center;
+
+    font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+    color: rgb(48, 48, 128);
+  }
+
+  #description-reina {
+    width: 100%;
+
+    margin: 0 auto;
+
+    font-family: "Courier New", Courier, monospace;
+  }
+
+  #reina-maria-title {
+    text-align: center;
+
+    position: relative;
+
+    font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+    color: white;
+
+    font-size: 3em;
+
+    height: 400px;
+
+    width: 0%;
+
+    padding-top: 60%;
+
+    left: 0;
+
+    z-index: -5;
+  }
+
+  #about-author-div {
+    position: relative;
+
+    bottom: 30em;
+
+    text-align: center;
+
+    width: 100vw;
+
+    margin: 0 auto;
+
+    font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+    color: rgb(48, 48, 128);
+  }
+
+  #join-text-div {
+    display: none;
+
+    gap: 0.5em;
+
+    margin: 0 auto;
+  }
+
+  #reina-repertoire-div {
+    position: relative;
+
+    margin: 0 auto;
+
+    bottom: 140px;
+  }
+
+  #text-set-1 {
+    visibility: hidden;
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 1024px) {
+  
+#reina-maria-title {
+  text-align: center;
+
+  position: relative;
+
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  color: white;
+
+  font-size: 8.5vw;
+
+  height: 400px;
+
+  width: 30px;
+
+  padding-top: 170px;
+
+  left: 22%;
+
+  z-index: -5;
+}
+
+}
+
+/* Laptop / PC */
+@media (min-width: 1025px) {
+}

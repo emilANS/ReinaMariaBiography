@@ -1,0 +1,99 @@
+#background {
+  position: absolute;
+
+  background: url("/background.png");
+
+  background-size: cover;
+
+  height: 100%;
+
+  bottom: 0px;
+
+  z-index: -4;
+
+  width: 100%;
+
+  box-shadow: inset 0px -70px 100px white;
+}
+
+#manuscript-background {
+  position: absolute;
+
+  background: url("/manuscript.png");
+  background-size: cover;
+
+  text-align: center;
+
+  width: 100vw;
+
+  height: 900px;
+
+  left: 0;
+
+  bottom: 50%;
+
+  top: -20%;
+
+  bottom: 0;
+
+  right: 0;
+
+  opacity: 0.25;
+
+  background-size: auto;
+
+  box-shadow: inset 0px 150px 100px white,
+              inset 0px -250px 100px white;
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  #background {
+    position: absolute;
+
+    bottom: 40%;
+
+    height: 100%;
+
+    z-index: -4;
+
+    width: 100%;
+
+    visibility: hidden;
+  }
+
+  #manuscript-background {
+    position: absolute;
+
+    background: url("/manuscript.png");
+    background-size: cover;
+
+    text-align: center;
+
+    width: 100vw;
+
+    height: 150%;
+
+    left: 0;
+
+    bottom: 50%;
+
+    top: -20%;
+
+    bottom: 0;
+
+    right: 0;
+
+    opacity: 0.25;
+
+    background-size: auto;
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 1024px) {
+}
+
+/* Laptop / PC */
+@media (min-width: 1025px) {
+}

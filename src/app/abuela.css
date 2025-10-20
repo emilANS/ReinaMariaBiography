@@ -1,0 +1,118 @@
+#photo-abuela {
+  position: relative;
+
+  width: 40%;
+
+  z-index: -5;
+
+  margin: 0 auto;
+
+  box-shadow: 0px 5px 5px 10px rgba(0, 0, 0, 0.112);
+}
+
+#photo-abuela-div {
+  display: flex;
+
+
+  margin: 0 auto;
+
+  position: relative;
+
+  flex-direction: column;
+
+  padding: 0;
+}
+
+#about-author-div {
+  position: relative;
+
+  bottom: 350px;
+
+  text-align: center;
+
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  color: rgb(48, 48, 128);
+}
+
+#reina-maria-repertoire {
+  display: flex;
+
+  text-align: center;
+
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+
+  color: rgba(48, 48, 128, 0.734);
+
+  position: relative;
+
+  bottom: 120%;
+}
+
+#reina-maria-repertoire::after {
+  content: "";
+
+  width: 100%;
+
+  height: 50%;
+
+  top: 120%;
+
+  position: absolute;
+
+  background-color: rgb(155, 155, 247);
+
+  transform-origin: center;
+
+
+  border-radius: 100% 0%;
+
+  border-bottom-left-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  #photo-abuela {
+    position: relative;
+
+    width: 100%;
+
+    height: 100VW;
+
+    z-index: -5;
+
+  }
+
+  #photo-abuela-div {
+  display: flex;
+
+  margin: 0 auto;
+
+  position: relative;
+
+  flex-direction: column;
+}
+
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 1024px) {
+  #photo-abuela {
+  position: relative;
+
+  width: 60%;
+
+  z-index: -5;
+
+  margin: 0 auto;
+
+  box-shadow: 0px 5px 5px 10px rgba(0, 0, 0, 0.112);
+}
+}
+
+/* Laptop / PC */
+@media (min-width: 1025px) {
+}

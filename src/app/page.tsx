@@ -1,103 +1,145 @@
-import Image from "next/image";
+"use client";
+
+import "./book.css";
+import "./abuela.css";
+import "./background.css";
+import "./text.css";
+
+import { motion } from "motion/react";
+import BookAndPaper from "./BookAndPaper";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div style={{ margin: 0, padding: 0, width: "100%" }}>
+      <motion.div
+        id="background"
+        transition={{ duration: 2 }}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+      ></motion.div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      <div id="book-showcase">
+        <div id="photo-abuela-div">
+          <motion.img
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.5 }}
+            src={"/fotoAbuela1.jpg"}
+            id="photo-abuela"
+          ></motion.img>
+
+          <motion.h1
+            initial={{ opacity: 0, top: 50 }}
+            animate={{ opacity: 1, top: -470 }}
+            transition={{ duration: 1.5 }}
+            id="reina-maria-title"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            Reina Maria Rodríguez
+          </motion.h1>
+
+          <motion.div
+            transition={{ duration: 1 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            id="about-author-div"
           >
-            Read our docs
-          </a>
+            <motion.div id="manuscript-background"></motion.div>
+
+            <div id="about-author-sub-div">
+              <h1>About The Author</h1>
+
+              <h2 id="info-about-reina-text">
+                Reina Maria Rodriguez, Author of Several{" "}
+                <u id="underlined-text">Award Winnings Books</u>
+              </h2>
+
+              <motion.h2
+                id="info-about-reina-text"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1, delay: 0.3 }}
+              >
+                Winner of the Pablo Neruda Prize (2014)
+              </motion.h2>
+
+              <motion.h2
+                id="info-about-reina-text"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1, delay: 1.0 }}
+              >
+                Also Winner of the Cuban National Literature Prize (2013)
+              </motion.h2>
+
+              <br></br>
+
+              <motion.h2
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1, delay: 1.5 }}
+                id="underlined-text-rect"
+              >
+                In his House in La Havana,{" "}
+              </motion.h2>
+
+              <motion.h2
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1, delay: 2.0 }}
+                id="description-reina"
+              >
+                She made several influential books that reflects the cuban
+                lifestyle, and the truth of our lives as humans. Books like, El
+                Piano (2016), Bosque Negro (2005), Variedades de Galeano (2008),
+                Handwritten by the great poetize Reina Maria.
+              </motion.h2>
+            </div>
+          </motion.div>
+
+          <div id="reina-repertoire-div">
+              {/*             <motion.img
+              id="text-set-1"
+              transition={{ duration: 1.0 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              src={"/textSet.png"}
+            ></motion.img>
+            */}
+            <motion.h1
+              transition={{ duration: 1 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              id="reina-maria-repertoire"
+            >
+              Reina Maria Repertoire
+            </motion.h1>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+
+        <motion.div id="background-2-books"></motion.div>
+
+        <BookAndPaper
+          bookCover={"/poemasNavidad.jpeg"}
+          paperTexture={"/paperTexture1.png"}
+        ></BookAndPaper>
+        <BookAndPaper
+          bookCover={"/elPiano.jpg"}
+          paperTexture={"/paperTexture2.png"}
+        ></BookAndPaper>
+        <BookAndPaper
+          bookCover={"/bosqueNegro.jpg"}
+          paperTexture={"/paperTexture3.png"}
+        ></BookAndPaper>
+        
+        <motion.h4
+          id="credits"
+          whileInView={{ opacity: 1 }}
+          initial={{ opacity: 0 }}
+          transition={{ duration: 0.7 }}
         >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+          Made with Love by his Grandson Emil Aneiros Santos
+        </motion.h4>
+      </div>
     </div>
   );
 }
